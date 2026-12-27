@@ -1,0 +1,2 @@
+{ "name": "onebazaar", "version": "2.0.0", "private": true, "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node --disable-warning=ExperimentalWarning server.js", "make-admin": "node --disable-warning=ExperimentalWarning src/make-admin.js", "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js" } }
